@@ -1,0 +1,180 @@
+*{
+margin:0;
+padding:0;
+
+
+}
+html{
+scroll-behavior:smooth;
+font-family:tahoma;}
+
+
+ h1{
+text-align:center;
+position:fixed;
+top:0; left:20%;
+color:purple;
+}
+
+
+ul{
+list-style:none;
+height:100%;
+width:125px;
+position:fixed;
+top:0; left:0;
+background:crimson;
+box-shadow:2px 0px 5px black
+}
+
+ul li {
+margin:5px;
+padding:5px;
+margin-top:75px;
+
+
+
+
+}
+
+ul li a {
+
+color:white;
+text-decoration:none;
+font-size:15px;
+padding:5px;
+
+
+
+}
+
+
+ul li a:hover{
+
+background:white;
+color:blue;
+
+
+
+}
+
+section{
+height:100vh;
+width:100vw;
+display:flex;
+align-items:top;
+justify-content:center;
+text-transform:uppercase;
+
+
+
+
+}
+
+
+#section1{
+background: url(AD.jpg);
+}
+#section2{
+background: url(AD.jpg);
+}
+#section3{
+background: url(AD.jpg);
+}
+#section4{
+background: url(AD.jpg);
+}
+#section5{
+background: (HW2.jpg);
+}
+
+
+.t3 {
+	
+color:white;
+width:450px;
+height:550px;	
+	
+	
+	
+}
+
+
+.t3 .btn11 {
+	
+	background-color:blue;
+	
+}
+
+.t3 .btn22 {
+	
+	background-color:red;
+	
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+main {
+    flex: 1;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: auto;
+    width:50%;
+    padding:10px;
+    top:20%;
+    position:absolute;
+     transform:(0-50%);
+    left:30%;
+     
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    flex: 1 0 calc(40% - 10px);
+    
+}
+
+.card h2 {
+    color: #333;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* Footer styles */
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}

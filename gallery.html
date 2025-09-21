@@ -1,0 +1,49 @@
+<!Doctype html>
+<html>
+<head>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title> Gallery </title>
+	<link rel="stylesheet" href="gStyle.css">
+</head>
+<body>
+	<div class="full-img" id="fullImgBox">
+	  <img src="picture1.jpg" id="fullImg">
+	<span onclick="closeFullImg()">X</span>
+	</div>
+
+	<div class="img-gallery">
+	  <img src="picture1.jpg" onclick="openFullImg(this.src)">	 
+	  <img src="picture2.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture3.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture4.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture5.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture6.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture7.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture8.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture9.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture10.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture11.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture12.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture13.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture14.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture15.jpg" onclick="openFullImg(this.src)">
+	  <img src="picture16.jpg" onclick="openFullImg(this.src)">
+	</div>
+
+	<script>
+	  var fullImgBox= document.getElementById("fullImgBox");
+	  var fullImg= document.getElementById("fullImg");
+
+	  function openFullImg(pic){
+	    fullImgBox.style.display="flex";
+	    fullImg.src=pic;
+	}
+
+	function closeFullImg(){
+	   fullImgBox.style.display="none";
+	}
+	</script>
+
+	
+</body>
+</html>
